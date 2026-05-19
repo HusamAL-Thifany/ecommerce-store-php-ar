@@ -1,0 +1,18 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+
+# Composer / Node (إن ظهر لاحقًا)
+vendor/
+node_modules/
+
+# Environment secrets (إن وجدت لاحقًا)
+.env
+.env.*
+

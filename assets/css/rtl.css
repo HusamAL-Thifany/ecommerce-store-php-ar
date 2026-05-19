@@ -1,0 +1,55 @@
+assets/css/rtl.css
+
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .header {
+    flex-direction: row-reverse; /* For reversing order of items in header */
+}
+
+html[dir="rtl"] .header .search-bar input {
+    border-radius: 0 5px 5px 0; /* Adjust border radius for RTL */
+}
+
+html[dir="rtl"] .header .search-bar button {
+    border-radius: 5px 0 0 5px; /* Adjust border radius for RTL */
+}
+
+html[dir="rtl"] .header .nav-icons .icon span {
+    right: auto;
+    left: -5px; /* Position cart/notification count on left in RTL */
+}
+
+/* html[dir="rtl"] .navbar ul {
+    /* No change needed for justify-content: center; */
+
+/* Adjust form labels and inputs alignment */
+html[dir="rtl"] .form-group label {
+    text-align: right;
+}
+
+/* Product Details Page specific RTL adjustments */
+html[dir="rtl"] .product-details {
+    flex-direction: row-reverse; /* Reverses order of image and info */
+}
+
+html[dir="rtl"] .product-details .add-to-cart-section {
+    flex-direction: row-reverse; /* Reverses order of quantity and buttons */
+}
+
+/* Cart Page specific RTL adjustments */
+html[dir="rtl"] .cart-table th,
+html[dir="rtl"] .cart-table td {
+    text-align: center; /* Keep text centered for table cells */
+}
+
+html[dir="rtl"] .cart-total {
+    text-align: right; /* Changed to right for RTL */
+}
+
+html[dir="rtl"] .cart-actions {
+    justify-content: space-between; /* Keeps buttons spaced out */
+    flex-direction: row-reverse; /* Reverses order of buttons (e.g., continue shopping then checkout) */
+}

@@ -1,0 +1,79 @@
+/* assets/css/style.css */
+
+:root {
+    /* Primary Colors */
+    --primary-color: #007bff; /* أزرق */
+    --secondary-color: #6c757d; /* رمادي */
+
+    /* Status Colors */
+    --success-color: #28a745; /* أخضر */
+    --danger-color: #dc3545; /* أحمر */
+    --warning-color: #ffc107; /* أصفر */
+    --info-color: #17a2b8; /* سماوي */
+
+    /* Text & Background Colors */
+    --dark-text: #343a40; /* نص داكن جداً */
+    --light-text: #f8f9fa; /* نص فاتح جداً */
+    --light-bg: #f8f9fa; /* خلفية فاتحة */
+    --dark-bg: #343a40; /* خلفية داكنة (للفوتر/الهيدر) */
+
+    /* Border & Shadow */
+    --border-color: #dee2e6; /* لون حدود فاتح */
+    --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); /* ظل قياسي */
+
+    /* Typography */
+    --font-family-base: 'Cairo', sans-serif; /* خط القاهرة، وخطوط sans-serif كبديل */
+    --font-size-base: 1rem;
+    --line-height-base: 1.5;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 3rem;
+}
+
+/* Rest of your style.css code goes here */
+
+/* General Body Styles */
+body {
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--dark-text);
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 0;
+    direction: rtl; /* Default for RTL */
+    text-align: right; /* Default text alignment for RTL */
+}
+
+/* Example usage of variables */
+.btn {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    border: none;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: darken(var(--primary-color), 10%); /* This would need SASS/LESS or manual darkeing */
+    /* For pure CSS, you might use a slightly darker hex code directly */
+    background-color: #0056b3;
+}
+
+.error-message {
+    color: var(--danger-color);
+    font-weight: bold;
+}
+
+.success-message {
+    color: var(--success-color);
+    font-weight: bold;
+}
+
+/* ... etc. ... */

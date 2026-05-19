@@ -1,0 +1,77 @@
+/* admin/assets/css/rtl.css */
+
+/*
+   هذا الملف مخصص لتجاوزات أو أنماط RTL محددة للوحة تحكم المدير فقط.
+   عادةً، يتم تعريف خصائص RTL العامة في assets/css/rtl.css (للموقع الأمامي).
+   ويمكن أن يتضمن admin/assets/css/admin.css بعض تعديلات RTL الأساسية للوحة المدير.
+
+   استخدم هذا الملف لأي أنماط RTL إضافية أو لتجاوز أنماط معينة
+   تتضارب مع تصميم لوحة المدير في الوضع RTL.
+*/
+
+/* مثال: تعديل موقع شريط التمرير الأفقي في جداول لوحة المدير */
+.admin-content table {
+    /* إذا كانت الجداول تظهر بشكل سيء أو تحتاج لضبط خاص في RTL */
+    overflow-x: auto; /* لتمكين التمرير الأفقي للجداول الكبيرة */
+    direction: rtl; /* تأكيد اتجاه الجدول من اليمين لليسار */
+}
+
+.admin-content table th,
+.admin-content table td {
+    text-align: right; /* ضمان محاذاة النص لليمين في خلايا الجدول */
+}
+
+/* تعديل الهوامش/المسافات لعناصر معينة في لوحة المدير لتناسب RTL */
+/* الأيقونات في الشريط الجانبي */
+.admin-sidebar ul li a i {
+    margin-right: 10px; /* مسافة على اليمين للأيقونة (في RTL) */
+    margin-left: 0;   /* إزالة المسافة على اليسار إن وجدت */
+}
+
+/* الأزرار أو المجموعات ذات الاتجاه الأفقي */
+.admin-content .btn-group,
+.admin-content form.d-flex { /* مثال لمجموعة أزرار أو نموذج عرض مرن */
+    flex-direction: row-reverse; /* عكس ترتيب العناصر في RTL */
+}
+
+/* محاذاة الأزرار في النماذج */
+.admin-content form button,
+.admin-content form .btn {
+    /* إذا كانت هناك حاجة لمحاذاة خاصة للأزرار في RTL */
+    margin-left: 10px; /* مسافة بين الأزرار */
+    margin-right: 0;
+}
+
+.admin-content form button:last-child,
+.admin-content form .btn:last-child {
+    margin-left: 0;
+}
+
+/* التباعد حول العناصر الفرعية في RTL */
+.order-details-card ul li span:first-child {
+    margin-right: 0; /* لا مسافة على اليمين */
+    margin-left: auto; /* دفع العنصر الثاني لليسار */
+}
+
+.order-details-card ul li span:last-child {
+    margin-left: 0; /* لا مسافة على اليسار */
+    margin-right: auto; /* دفع العنصر الأول لليمين */
+}
+
+/* تعديلات للنماذج حيث قد تكون العلامات على اليسار */
+.admin-content .form-group input[type="radio"],
+.admin-content .form-group input[type="checkbox"] {
+    margin-left: 10px; /* مسافة بعد مربع الاختيار/الراديو */
+    margin-right: 0;
+}
+
+/* إذا كان هناك أي استخدام لخاصية float: left/right */
+/* يمكنك تجاوزها هنا لجعلها تعمل بشكل صحيح في RTL */
+/* .float-left { float: right; } */
+/* .float-right { float: left; } */
+
+/*
+   ملاحظة: العديد من هذه التعديلات قد تكون موجودة بالفعل في
+   admin/assets/css/admin.css إذا تم تصميمه مع الأخذ في الاعتبار RTL من البداية.
+   هذا الملف مخصص لتلك الحالات التي تحتاج فيها إلى ضبط دقيق أو تجاوز.
+*/
